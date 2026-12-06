@@ -1,5 +1,3 @@
-# Amazon-Landing-Page
-Amazon-inspired shopping homepage built with HTML and CSS as a front-end practice project.
 # Amazon-Inspired Landing Page
 
 A static e-commerce homepage inspired by Amazon, created as a front-end practice project using HTML and CSS.
