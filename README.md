@@ -20,15 +20,19 @@ A static shopping homepage inspired by Amazon, built with HTML and CSS as a fron
 
 ![Landing page screenshot 6](<Screenshot 2026-12-06 171502.png>)
 
-![Landing page screenshot 7](<Screenshot 2026-12-06 171923.png>)
-
 ## Features
 
-- Amazon-inspired navigation and search bar
-- Promotional hero carousel
-- Product category cards and horizontal product rows
-- Featured product section
-- Responsive styling for smaller screens
+- Amazon-inspired two-row navigation
+- Category dropdown menu
+- Account, language, and delivery-location pop-ups
+- Promotional hero image carousel
+- Product category cards
+- Horizontally scrollable product rows
+- Featured product section with rating and pricing
+- Browsing history section
+- Multi-column footer with helpful links
+- Responsive layout for smaller screens
+- Hover effects on buttons, links, and product images
 
 ## Built With
 
